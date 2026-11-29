@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/corvus-gateway/gateway
-    tag: "1.10.0@sha256:9c5abc115f9e1e8c24fd3642f5834aeb093ecf79520e26cebe93be0814a480a6"
+    tag: "1.10.2@sha256:2d0c834b7b46c8dfe0013483c5d90ced5b1ab4b8bc5a8b6a8a57e05deb5a9705"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"

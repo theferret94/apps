@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/andiwirz/scanvento/api
-    tag: "0.0.49@sha256:fe7f27689df58089c17646ab88df0c324df7a85ff2d041d7f4be891ed4cfb1e6"
+    tag: "0.0.55@sha256:649bfc58752abca89843581bc2bf779f49ad8ed0fbd580880f3cb0e4f05a6115"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"
